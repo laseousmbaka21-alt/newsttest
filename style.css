@@ -2962,3 +2962,1269 @@ section {
         font-size: 9px;
     }
 }
+
+
+
+
+/* ================================
+   FIX FOR MOBILE OVERFLOW
+================================ */
+
+/* Add this to your main CSS or at the top of your mobile styles */
+
+* {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.container, .page-container, .admissions-container, .curriculum-container, .about-container {
+    max-width: 100%;
+    overflow-x: hidden;
+    padding: 0 15px;
+}
+
+/* ================================
+   MOBILE RESPONSIVE FIXES
+================================ */
+
+@media screen and (max-width: 992px) {
+    /* Fix all sections */
+    section {
+        padding: 50px 15px;
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* Fix containers */
+    .container {
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+        padding: 0;
+    }
+
+    /* Fix cards - PREVENT OVERFLOW */
+    .why-grid,
+    .facility-grid,
+    .tools-grid,
+    .news-grid {
+        display: grid;
+        grid-template-columns: 1fr; /* Single column on mobile */
+        gap: 20px;
+        width: 100%;
+        padding: 0;
+    }
+
+    /* Force cards to fit */
+    .why-card,
+    .facility-card,
+    .tool-card,
+    .news-card {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    /* Fix facility card images */
+    .facility-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    /* Fix about section */
+    .about .container {
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+        flex: none;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    /* Fix faith section */
+    .faith-container {
+        flex-direction: column;
+        padding: 0;
+        width: 100%;
+        gap: 30px;
+    }
+
+    .faith-text,
+    .faith-image {
+        width: 100%;
+        flex: none;
+    }
+
+    .faith-image img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    /* Fix hero slider on mobile */
+    .hero {
+        height: 60vh;
+        overflow: hidden;
+    }
+
+    .overlay {
+        padding: 20px;
+    }
+
+    .overlay h1 {
+        font-size: 28px;
+    }
+
+    .overlay h2 {
+        font-size: 20px;
+    }
+
+    .overlay p {
+        font-size: 14px;
+        width: 100%;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    /* Fix slider buttons */
+    .prev,
+    .next {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+
+    /* Fix footer */
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .footer-box {
+        width: 100%;
+    }
+
+    /* Fix CTA section */
+    .cta {
+        padding: 50px 20px;
+        width: 100%;
+    }
+
+    .cta h2 {
+        font-size: 28px;
+    }
+
+    /* Fix contact section */
+    .contact-section {
+        padding: 40px 15px;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .info-card {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .contact-form-wrapper {
+        padding: 20px 15px;
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Fix admissions page */
+    .admissions-section {
+        padding: 20px 15px 50px;
+    }
+
+    .admissions-hero {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-image img {
+        max-width: 200px;
+        margin: 0 auto;
+    }
+
+    .application-form-wrapper {
+        padding: 20px 15px;
+        width: 100%;
+    }
+
+    .application-form {
+        width: 100%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .requirements-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .requirement-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .admissions-contact {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .contact-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* Fix curriculum page */
+    .curriculum-section {
+        padding: 0 0 50px 0;
+    }
+
+    .curriculum-container {
+        padding: 0 15px;
+    }
+
+    .program-block {
+        padding: 20px 15px;
+        width: 100%;
+    }
+
+    .program-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .gallery-item {
+        aspect-ratio: 4/3;
+        width: 100%;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .program-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .detail-item {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .choose-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .choose-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .competencies-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .competency-item {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .curriculum-cta {
+        padding: 40px 20px;
+        width: 100%;
+    }
+
+    .curriculum-cta h2 {
+        font-size: 26px;
+    }
+
+    /* Fix about page */
+    .about-section {
+        padding: 0 0 50px 0;
+    }
+
+    .about-container {
+        padding: 0 15px;
+    }
+
+    .dominican-overlay {
+        padding: 30px 20px;
+        width: 100%;
+    }
+
+    .dominican-content {
+        width: 100%;
+    }
+
+    .dominican-content h2 {
+        font-size: 26px;
+    }
+
+    .story-highlights {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .highlight {
+        width: 100%;
+    }
+
+    .vision-mission {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .vm-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .leadership-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .leader-card {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .leader-image {
+        aspect-ratio: 4/3;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .stat-item {
+        width: 100%;
+        padding: 15px;
+        border-right: none;
+    }
+
+    .stat-number {
+        font-size: 28px;
+    }
+
+    .about-cta {
+        padding: 40px 20px;
+        width: 100%;
+    }
+
+    .about-cta .cta-content h2 {
+        font-size: 26px;
+    }
+
+    /* Fix features strip */
+    .features-strip {
+        padding: 20px 15px;
+        width: 100%;
+        margin-top: -20px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .feature-item {
+        width: 100%;
+        padding: 12px 15px;
+        flex-direction: row;
+    }
+
+    .feature-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 18px;
+    }
+
+    .feature-content h4 {
+        font-size: 13px;
+    }
+
+    .feature-content p {
+        font-size: 11px;
+    }
+
+    /* Fix page hero */
+    .page-hero {
+        padding: 50px 20px;
+        width: 100%;
+    }
+
+    .page-hero h1 {
+        font-size: 28px;
+    }
+
+    .page-hero p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    /* Fix mission statement */
+    .mission-statement {
+        padding: 25px 20px;
+        width: 100%;
+    }
+
+    .mission-content h2 {
+        font-size: 26px;
+    }
+
+    .mission-content p {
+        font-size: 15px;
+    }
+
+    .mission-tags {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    /* Fix general cards and containers */
+    .welcome-content {
+        padding: 25px 20px;
+        width: 100%;
+    }
+
+    .welcome-highlights {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .highlight-item {
+        width: 100%;
+    }
+
+    /* Fix terms and conditions */
+    .terms-conditions {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+        width: 100%;
+    }
+
+    /* Fix success messages */
+    .success-message {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        width: 100%;
+    }
+
+    /* Fix social icons */
+    .social-icons {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .social-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    /* Fix submit buttons */
+    .submit-btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 15px;
+    }
+
+    /* Fix school stats */
+    .school-stats {
+        padding: 25px 15px;
+        width: 100%;
+    }
+
+    /* Fix all tables or grids */
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+        width: 100% !important;
+    }
+
+    /* Fix any overflowing text */
+    p, h1, h2, h3, h4, h5, h6, span, a {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        max-width: 100%;
+    }
+
+    /* Fix images */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Fix any horizontal scroll */
+    .scrollable {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 10px;
+    }
+}
+
+/* Very Small Phones */
+@media screen and (max-width: 480px) {
+    section {
+        padding: 35px 12px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .feature-item {
+        padding: 10px 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .competencies-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .program-details {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .stat-item {
+        padding: 12px;
+        border-bottom: 1px solid #f0f2f5;
+    }
+
+    .stat-item:last-child {
+        border-bottom: none;
+    }
+
+    .stat-number {
+        font-size: 24px;
+    }
+
+    .hero {
+        height: 50vh;
+    }
+
+    .overlay h1 {
+        font-size: 22px;
+    }
+
+    .overlay h2 {
+        font-size: 18px;
+    }
+
+    .overlay p {
+        font-size: 13px;
+    }
+
+    .hero-btn {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+
+    .cta h2 {
+        font-size: 22px;
+    }
+
+    .cta-btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+    .section-title h2 {
+        font-size: 22px;
+    }
+}
+
+/* Extra Small Devices (below 360px) */
+@media screen and (max-width: 360px) {
+    .navbar {
+        padding: 8px 10px;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+    }
+
+    .logo p {
+        font-size: 9px;
+    }
+
+    .menu-toggle {
+        font-size: 20px;
+        padding: 3px 6px;
+    }
+
+    .top-bar {
+        font-size: 9px;
+        padding: 0 10px;
+        min-height: 32px;
+    }
+
+    .top-left {
+        gap: 6px;
+    }
+
+    .top-right {
+        gap: 6px;
+    }
+
+    .top-left span i {
+        font-size: 9px;
+        margin-right: 2px;
+    }
+
+    .hero .overlay h1 {
+        font-size: 18px;
+    }
+
+    .hero .overlay h2 {
+        font-size: 15px;
+    }
+
+    .hero .overlay p {
+        font-size: 11px;
+    }
+
+    .section-title h2 {
+        font-size: 18px;
+    }
+
+    .prev,
+    .next {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .prev {
+        left: 5px;
+    }
+
+    .next {
+        right: 5px;
+    }
+}
+
+
+
+
+/* ================================
+   FIX FOR ELONGATED CARDS WITH IMAGES
+================================ */
+
+/* Base fix for all cards */
+.card, 
+.facility-card, 
+.news-card, 
+.leader-card,
+.program-block,
+.requirement-card,
+.choose-card,
+.vm-card {
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+/* Fix images inside cards */
+.card img,
+.facility-card img,
+.news-card img,
+.leader-card img,
+.program-block img,
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Force consistent card heights */
+.facility-card,
+.news-card {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 350px;
+}
+
+.facility-card .facility-content,
+.news-card .news-content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* ================================
+   MOBILE FIXES FOR IMAGE CARDS
+================================ */
+
+@media screen and (max-width: 992px) {
+    /* Facility Cards */
+    .facility-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .facility-card {
+        width: 100%;
+        min-height: 280px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        transition: transform 0.3s ease;
+    }
+
+    .facility-card img {
+        width: 100%;
+        height: 160px !important;
+        object-fit: cover;
+        display: block;
+    }
+
+    .facility-card .facility-content {
+        padding: 15px;
+    }
+
+    .facility-card .facility-content h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .facility-card .facility-content p {
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+    /* News Cards */
+    .news-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .news-card {
+        width: 100%;
+        min-height: 260px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 150px !important;
+        object-fit: cover;
+        display: block;
+    }
+
+    .news-card .news-content {
+        padding: 15px;
+    }
+
+    .news-card .news-content h3 {
+        font-size: 15px;
+        margin-bottom: 6px;
+    }
+
+    .news-card .news-content p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* Leadership Cards */
+    .leadership-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .leader-card {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    }
+
+    .leader-card .leader-image {
+        aspect-ratio: 1/1;
+        overflow: hidden;
+        background: #f0f2f5;
+    }
+
+    .leader-card .leader-image img {
+        width: 100%;
+        height: 100% !important;
+        object-fit: cover;
+        display: block;
+    }
+
+    .leader-card .leader-info {
+        padding: 15px;
+    }
+
+    .leader-card .leader-info h4 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .leader-card .leader-info p {
+        font-size: 13px;
+    }
+
+    /* Gallery Items */
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .gallery-item {
+        aspect-ratio: 4/3;
+        border-radius: 10px;
+        overflow: hidden;
+        width: 100%;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100% !important;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Program Blocks */
+    .program-block {
+        padding: 20px 15px;
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .program-block .program-header {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .program-block .program-icon {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 24px;
+    }
+
+    .program-block .program-title h3 {
+        font-size: 20px;
+    }
+
+    .program-block .program-title p {
+        font-size: 14px;
+    }
+
+    /* Why Choose Cards */
+    .choose-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .choose-card {
+        width: 100%;
+        padding: 25px 20px;
+        border-radius: 12px;
+    }
+
+    .choose-card .choose-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .choose-card h3 {
+        font-size: 18px;
+    }
+
+    .choose-card p {
+        font-size: 14px;
+    }
+
+    /* Requirement Cards */
+    .requirements-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .requirement-card {
+        width: 100%;
+        padding: 20px;
+        border-radius: 12px;
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .requirement-card .requirement-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 18px;
+    }
+
+    .requirement-card .requirement-content h4 {
+        font-size: 15px;
+    }
+
+    .requirement-card .requirement-content p {
+        font-size: 13px;
+    }
+
+    /* Vision & Mission Cards */
+    .vision-mission {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .vm-card {
+        width: 100%;
+        padding: 25px;
+        border-radius: 12px;
+    }
+
+    .vm-card .vm-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 26px;
+    }
+
+    .vm-card h3 {
+        font-size: 20px;
+    }
+
+    .vm-card p {
+        font-size: 14px;
+    }
+
+    /* Competency Items */
+    .competencies-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .competency-item {
+        width: 100%;
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+
+    .competency-item .competency-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .competency-item h4 {
+        font-size: 14px;
+    }
+
+    .competency-item p {
+        font-size: 12px;
+    }
+
+    /* Why Cards */
+    .why-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .why-card {
+        width: 100%;
+        padding: 25px 15px;
+        border-radius: 12px;
+        min-height: 200px;
+        text-align: center;
+    }
+
+    .why-card i {
+        font-size: 40px;
+        margin-bottom: 15px;
+    }
+
+    .why-card h3 {
+        font-size: 16px;
+    }
+
+    .why-card p {
+        font-size: 13px;
+    }
+
+    /* Tools Cards */
+    .tools-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .tool-card {
+        width: 100%;
+        padding: 25px 15px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    .tool-card i {
+        font-size: 40px;
+        margin-bottom: 15px;
+    }
+
+    .tool-card h3 {
+        font-size: 15px;
+    }
+
+    .tool-card p {
+        font-size: 13px;
+    }
+}
+
+/* ================================
+   SINGLE COLUMN FOR VERY SMALL SCREENS
+================================ */
+
+@media screen and (max-width: 600px) {
+    .facility-grid,
+    .news-grid,
+    .leadership-grid,
+    .why-grid,
+    .tools-grid,
+    .competencies-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .facility-card,
+    .news-card,
+    .leader-card,
+    .why-card,
+    .tool-card,
+    .competency-item {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    /* Fix images on single column */
+    .facility-card img {
+        height: 180px !important;
+    }
+
+    .news-card img {
+        height: 170px !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .program-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+}
+
+/* ================================
+   EXTRA SMALL SCREENS
+================================ */
+
+@media screen and (max-width: 400px) {
+    .facility-card {
+        min-height: 240px;
+    }
+
+    .facility-card img {
+        height: 150px !important;
+    }
+
+    .facility-card .facility-content {
+        padding: 12px;
+    }
+
+    .facility-card .facility-content h3 {
+        font-size: 14px;
+    }
+
+    .facility-card .facility-content p {
+        font-size: 12px;
+    }
+
+    .news-card {
+        min-height: 220px;
+    }
+
+    .news-card img {
+        height: 130px !important;
+    }
+
+    .news-card .news-content {
+        padding: 12px;
+    }
+
+    .news-card .news-content h3 {
+        font-size: 14px;
+    }
+
+    .news-card .news-content p {
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+    }
+
+    .gallery-item {
+        aspect-ratio: 1/1;
+    }
+}
